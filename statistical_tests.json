@@ -1,0 +1,585 @@
+{
+  "N_test": 2450,
+  "bootstrap_resamples": 10000,
+  "seed": 20260501,
+  "accuracy_ci": {
+    "CNN1": {
+      "correct": 1810,
+      "acc": 73.88,
+      "wilson95": [
+        72.1,
+        75.58
+      ]
+    },
+    "CNN2": {
+      "correct": 1866,
+      "acc": 76.16,
+      "wilson95": [
+        74.44,
+        77.81
+      ]
+    },
+    "CNN3": {
+      "correct": 1894,
+      "acc": 77.31,
+      "wilson95": [
+        75.61,
+        78.92
+      ]
+    },
+    "SumRule": {
+      "correct": 1926,
+      "acc": 78.61,
+      "wilson95": [
+        76.94,
+        80.19
+      ]
+    },
+    "ProductRule": {
+      "correct": 1920,
+      "acc": 78.37,
+      "wilson95": [
+        76.69,
+        79.95
+      ]
+    },
+    "Proposed": {
+      "correct": 2046,
+      "acc": 83.51,
+      "wilson95": [
+        81.99,
+        84.93
+      ]
+    },
+    "no_branch48": {
+      "correct": 2051,
+      "acc": 83.71,
+      "wilson95": [
+        82.2,
+        85.12
+      ]
+    },
+    "no_branch96": {
+      "correct": 2058,
+      "acc": 84.0,
+      "wilson95": [
+        82.5,
+        85.4
+      ]
+    },
+    "no_branch192": {
+      "correct": 2045,
+      "acc": 83.47,
+      "wilson95": [
+        81.95,
+        84.89
+      ]
+    },
+    "no_residual_se": {
+      "correct": 2083,
+      "acc": 85.02,
+      "wilson95": [
+        83.55,
+        86.38
+      ]
+    },
+    "no_se": {
+      "correct": 2048,
+      "acc": 83.59,
+      "wilson95": [
+        82.07,
+        85.01
+      ]
+    },
+    "no_learned_fusion": {
+      "correct": 2053,
+      "acc": 83.8,
+      "wilson95": [
+        82.28,
+        85.2
+      ]
+    }
+  },
+  "proposed_vs_each": [
+    {
+      "comparator": "CNN1",
+      "delta_acc_pp": 9.63,
+      "ci95": [
+        7.92,
+        11.31
+      ],
+      "discordant_prop_only": 359,
+      "discordant_comp_only": 123,
+      "mcnemar_p": 7.869201039357149e-28,
+      "holm_p": 8.656121143292864e-27
+    },
+    {
+      "comparator": "CNN2",
+      "delta_acc_pp": 7.35,
+      "ci95": [
+        5.76,
+        8.94
+      ],
+      "discordant_prop_only": 295,
+      "discordant_comp_only": 115,
+      "mcnemar_p": 2.4867168855195355e-19,
+      "holm_p": 2.4867168855195357e-18
+    },
+    {
+      "comparator": "CNN3",
+      "delta_acc_pp": 6.2,
+      "ci95": [
+        4.57,
+        7.84
+      ],
+      "discordant_prop_only": 285,
+      "discordant_comp_only": 133,
+      "mcnemar_p": 8.113094581383515e-14,
+      "holm_p": 7.301785123245163e-13
+    },
+    {
+      "comparator": "SumRule",
+      "delta_acc_pp": 4.9,
+      "ci95": [
+        3.39,
+        6.41
+      ],
+      "discordant_prop_only": 241,
+      "discordant_comp_only": 121,
+      "mcnemar_p": 2.760744325003235e-10,
+      "holm_p": 1.9325210275022646e-09
+    },
+    {
+      "comparator": "ProductRule",
+      "delta_acc_pp": 5.14,
+      "ci95": [
+        3.63,
+        6.65
+      ],
+      "discordant_prop_only": 249,
+      "discordant_comp_only": 123,
+      "mcnemar_p": 6.027609367335769e-11,
+      "holm_p": 4.822087493868615e-10
+    },
+    {
+      "comparator": "no_branch48",
+      "delta_acc_pp": -0.2,
+      "ci95": [
+        -1.51,
+        1.1
+      ],
+      "discordant_prop_only": 125,
+      "discordant_comp_only": 130,
+      "mcnemar_p": 0.8022683388581098,
+      "holm_p": 1.0
+    },
+    {
+      "comparator": "no_branch96",
+      "delta_acc_pp": -0.49,
+      "ci95": [
+        -1.8,
+        0.82
+      ],
+      "discordant_prop_only": 125,
+      "discordant_comp_only": 137,
+      "mcnemar_p": 0.4968434405167744,
+      "holm_p": 1.0
+    },
+    {
+      "comparator": "no_branch192",
+      "delta_acc_pp": 0.04,
+      "ci95": [
+        -1.27,
+        1.35
+      ],
+      "discordant_prop_only": 137,
+      "discordant_comp_only": 136,
+      "mcnemar_p": 1.0,
+      "holm_p": 1.0
+    },
+    {
+      "comparator": "no_residual_se",
+      "delta_acc_pp": -1.51,
+      "ci95": [
+        -2.94,
+        -0.08
+      ],
+      "discordant_prop_only": 143,
+      "discordant_comp_only": 180,
+      "mcnemar_p": 0.04499985270855202,
+      "holm_p": 0.2699991162513121
+    },
+    {
+      "comparator": "no_se",
+      "delta_acc_pp": -0.08,
+      "ci95": [
+        -1.51,
+        1.35
+      ],
+      "discordant_prop_only": 154,
+      "discordant_comp_only": 156,
+      "mcnemar_p": 0.9547197331420488,
+      "holm_p": 1.0
+    },
+    {
+      "comparator": "no_learned_fusion",
+      "delta_acc_pp": -0.29,
+      "ci95": [
+        -1.67,
+        1.1
+      ],
+      "discordant_prop_only": 151,
+      "discordant_comp_only": 158,
+      "mcnemar_p": 0.7329181581182883,
+      "holm_p": 1.0
+    }
+  ],
+  "css_dr_differences": {
+    "SumRule": {
+      "delta_css": 0.0392,
+      "css_ci95": [
+        0.0287,
+        0.0495
+      ],
+      "delta_dr_pp": 5.57,
+      "dr_ci95_pp": [
+        3.84,
+        7.33
+      ]
+    },
+    "ProductRule": {
+      "delta_css": 0.0388,
+      "css_ci95": [
+        0.0283,
+        0.049
+      ],
+      "delta_dr_pp": 5.14,
+      "dr_ci95_pp": [
+        3.45,
+        6.88
+      ]
+    },
+    "CNN1": {
+      "delta_css": 0.0551,
+      "css_ci95": [
+        0.0438,
+        0.0662
+      ],
+      "delta_dr_pp": 5.21,
+      "dr_ci95_pp": [
+        3.38,
+        7.06
+      ]
+    },
+    "CNN2": {
+      "delta_css": 0.056,
+      "css_ci95": [
+        0.0444,
+        0.0676
+      ],
+      "delta_dr_pp": 7.57,
+      "dr_ci95_pp": [
+        5.65,
+        9.44
+      ]
+    },
+    "CNN3": {
+      "delta_css": 0.0413,
+      "css_ci95": [
+        0.0303,
+        0.052
+      ],
+      "delta_dr_pp": 4.29,
+      "dr_ci95_pp": [
+        2.53,
+        6.06
+      ]
+    },
+    "no_residual_se": {
+      "delta_css": -0.0078,
+      "css_ci95": [
+        -0.0172,
+        0.0019
+      ],
+      "delta_dr_pp": -1.36,
+      "dr_ci95_pp": [
+        -2.89,
+        0.21
+      ]
+    },
+    "no_learned_fusion": {
+      "delta_css": 0.0066,
+      "css_ci95": [
+        -0.0035,
+        0.0165
+      ],
+      "delta_dr_pp": 2.0,
+      "dr_ci95_pp": [
+        0.35,
+        3.64
+      ]
+    },
+    "no_se": {
+      "delta_css": 0.0065,
+      "css_ci95": [
+        -0.0038,
+        0.0168
+      ],
+      "delta_dr_pp": 1.43,
+      "dr_ci95_pp": [
+        -0.28,
+        3.16
+      ]
+    },
+    "no_branch48": {
+      "delta_css": 0.0013,
+      "css_ci95": [
+        -0.0073,
+        0.01
+      ],
+      "delta_dr_pp": 0.14,
+      "dr_ci95_pp": [
+        -1.3,
+        1.61
+      ]
+    },
+    "no_branch96": {
+      "delta_css": -0.0052,
+      "css_ci95": [
+        -0.0141,
+        0.0037
+      ],
+      "delta_dr_pp": -1.36,
+      "dr_ci95_pp": [
+        -2.82,
+        0.07
+      ]
+    },
+    "no_branch192": {
+      "delta_css": 0.0,
+      "css_ci95": [
+        -0.0093,
+        0.0092
+      ],
+      "delta_dr_pp": -0.43,
+      "dr_ci95_pp": [
+        -1.96,
+        1.07
+      ]
+    }
+  },
+  "vs_published": {
+    "published": 0.8263,
+    "proposed_best_epoch_correct": 2046,
+    "binomial_two_sided_p": 0.2627175454918531,
+    "final_epoch_correct_approx": 2044,
+    "final_epoch_binomial_two_sided_p": 0.3109150917488288
+  },
+  "correlation_accuracy_css": {
+    "non_proposed_24": {
+      "n": 24,
+      "pearson_r": 0.879,
+      "pearson_p": 1.5868732929760685e-08,
+      "spearman_rho": 0.748,
+      "spearman_p": 2.6598359782618715e-05,
+      "bootstrap_r_ci95": [
+        0.738,
+        0.95
+      ]
+    },
+    "all_25_incl_proposed": {
+      "n": 25,
+      "pearson_r": 0.896,
+      "pearson_p": 1.389879530471769e-09,
+      "spearman_rho": 0.777,
+      "spearman_p": 4.938620978627463e-06,
+      "bootstrap_r_ci95": [
+        0.783,
+        0.956
+      ]
+    }
+  },
+  "screening_vs_baseline": [
+    {
+      "experiment": "ablate_no_branch48",
+      "category": "component_ablation",
+      "acc_pct": 43.06,
+      "delta_pp": 9.06,
+      "n_test": 2450,
+      "z": 6.52,
+      "p": 7.190828884719534e-11,
+      "holm_p": 8.628994661663441e-10
+    },
+    {
+      "experiment": "ablate_no_branch96",
+      "category": "component_ablation",
+      "acc_pct": 51.02,
+      "delta_pp": 17.02,
+      "n_test": 2450,
+      "z": 12.05,
+      "p": 1.9336391030249285e-33,
+      "holm_p": 2.900458654537393e-32
+    },
+    {
+      "experiment": "ablate_no_branch192",
+      "category": "component_ablation",
+      "acc_pct": 29.22,
+      "delta_pp": -4.78,
+      "n_test": 2450,
+      "z": -3.59,
+      "p": 0.000324679617727794,
+      "holm_p": 0.0016233980886389702
+    },
+    {
+      "experiment": "ablate_no_residual_se",
+      "category": "component_ablation",
+      "acc_pct": 55.67,
+      "delta_pp": 21.67,
+      "n_test": 2450,
+      "z": 15.25,
+      "p": 1.573038206126022e-52,
+      "holm_p": 2.6741649504142374e-51
+    },
+    {
+      "experiment": "ablate_no_se",
+      "category": "component_ablation",
+      "acc_pct": 45.35,
+      "delta_pp": 11.35,
+      "n_test": 2450,
+      "z": 8.12,
+      "p": 4.744074819366104e-16,
+      "holm_p": 6.167297265175936e-15
+    },
+    {
+      "experiment": "ablate_no_learned_fusion",
+      "category": "component_ablation",
+      "acc_pct": 38.65,
+      "delta_pp": 4.65,
+      "n_test": 2450,
+      "z": 3.39,
+      "p": 0.000708616983900433,
+      "holm_p": 0.002834467935601732
+    },
+    {
+      "experiment": "ablate_no_label_smoothing",
+      "category": "component_ablation",
+      "acc_pct": 42.9,
+      "delta_pp": 8.9,
+      "n_test": 2450,
+      "z": 6.4,
+      "p": 1.536104054184937e-10,
+      "holm_p": 1.6159617095719754e-09
+    },
+    {
+      "experiment": "hpo_lr_5e-4",
+      "category": "hyperparameter_sweep",
+      "acc_pct": 47.1,
+      "delta_pp": 13.1,
+      "n_test": 2450,
+      "z": 9.34,
+      "p": 9.658842410589888e-21,
+      "holm_p": 1.3522379374825844e-19
+    },
+    {
+      "experiment": "hpo_lr_2e-3",
+      "category": "hyperparameter_sweep",
+      "acc_pct": 26.04,
+      "delta_pp": -7.96,
+      "n_test": 2450,
+      "z": -6.08,
+      "p": 1.2188333383094689e-09,
+      "holm_p": 9.750666706475751e-09
+    },
+    {
+      "experiment": "hpo_bs_32",
+      "category": "hyperparameter_sweep",
+      "acc_pct": 57.14,
+      "delta_pp": 23.14,
+      "n_test": 2450,
+      "z": 16.26,
+      "p": 1.7797761446003088e-59,
+      "holm_p": 3.203597060280556e-58
+    },
+    {
+      "experiment": "hpo_dropout_0.5",
+      "category": "hyperparameter_sweep",
+      "acc_pct": 42.53,
+      "delta_pp": 8.53,
+      "n_test": 2450,
+      "z": 6.14,
+      "p": 8.097378271019609e-10,
+      "holm_p": 7.287640443917648e-09
+    },
+    {
+      "experiment": "pose_exclude_FL",
+      "category": "pose_ablation",
+      "acc_pct": 36.21,
+      "delta_pp": 2.21,
+      "n_test": 1972,
+      "z": 1.53,
+      "p": 0.1261280814080273,
+      "holm_p": 0.3783842442240819
+    },
+    {
+      "experiment": "pose_exclude_FR",
+      "category": "pose_ablation",
+      "acc_pct": 35.34,
+      "delta_pp": 1.34,
+      "n_test": 1961,
+      "z": 0.93,
+      "p": 0.3528429622296385,
+      "holm_p": 0.6345222420858534
+    },
+    {
+      "experiment": "pose_exclude_HL",
+      "category": "pose_ablation",
+      "acc_pct": 25.1,
+      "delta_pp": -8.9,
+      "n_test": 1964,
+      "z": -6.41,
+      "p": 1.4690560996108867e-10,
+      "holm_p": 1.6159617095719754e-09
+    },
+    {
+      "experiment": "pose_exclude_HR",
+      "category": "pose_ablation",
+      "acc_pct": 26.93,
+      "delta_pp": -7.07,
+      "n_test": 1964,
+      "z": -5.05,
+      "p": 4.412574655136049e-07,
+      "holm_p": 3.0888022585952345e-06
+    },
+    {
+      "experiment": "pose_exclude_S",
+      "category": "pose_ablation",
+      "acc_pct": 27.18,
+      "delta_pp": -6.82,
+      "n_test": 1939,
+      "z": -4.85,
+      "p": 1.2177186913421765e-06,
+      "holm_p": 7.306312148053059e-06
+    },
+    {
+      "experiment": "baseline_resnet_lite",
+      "category": "baseline_architecture",
+      "acc_pct": 32.65,
+      "delta_pp": -1.35,
+      "n_test": 2450,
+      "z": -1.0,
+      "p": 0.3172611210429267,
+      "holm_p": 0.6345222420858534
+    },
+    {
+      "experiment": "baseline_unet_lite",
+      "category": "baseline_architecture",
+      "acc_pct": 18.69,
+      "delta_pp": -15.31,
+      "n_test": 2450,
+      "z": -12.16,
+      "p": 5.00817194965055e-34,
+      "holm_p": 8.01307511944088e-33
+    }
+  ],
+  "screening_note": "Two-proportion z-tests against ablate_full (34.0%). Screening runs share the full test set, so this test is approximate (unpaired); pose runs use different test sets."
+}

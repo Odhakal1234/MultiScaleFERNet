@@ -1,0 +1,16 @@
+{
+  "dataset": "kdef",
+  "members": [
+    "CNN1",
+    "CNN2",
+    "CNN3",
+    "proposed_bs32_only",
+    "proposed_final"
+  ],
+  "accuracy": 0.830204081632653,
+  "macro_precision": 0.8286704158760366,
+  "macro_recall": 0.8302040816326531,
+  "macro_f1": 0.8266043160060544,
+  "clinical_safety_score": 0.9001020408163265,
+  "distress_group_recall": 0.8835714285714286
+}

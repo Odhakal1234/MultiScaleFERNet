@@ -1,0 +1,1405 @@
+{
+  "ablate_full": {
+    "name": "ablate_full",
+    "category": "component_ablation",
+    "params": {
+      "lr": 0.001,
+      "batch_size": 16,
+      "warm_start": true,
+      "label_smoothing": 0.1
+    },
+    "n_params": 1583615,
+    "train_size": 980,
+    "test_size": 2450,
+    "epochs": 10,
+    "seconds": 3289.845836162567,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.9576880406360238,
+        "test_acc": 0.16653061224489796
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.9507164118241291,
+        "test_acc": 0.19020408163265307
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.933105493564995,
+        "test_acc": 0.19877551020408163
+      },
+      {
+        "epoch": 4,
+        "train_loss": 1.9176573232728609,
+        "test_acc": 0.24571428571428572
+      },
+      {
+        "epoch": 5,
+        "train_loss": 1.8939638711968247,
+        "test_acc": 0.2571428571428571
+      },
+      {
+        "epoch": 6,
+        "train_loss": 1.8665585152956905,
+        "test_acc": 0.26448979591836735
+      },
+      {
+        "epoch": 7,
+        "train_loss": 1.8136587011570833,
+        "test_acc": 0.3004081632653061
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.8010762584452726,
+        "test_acc": 0.27591836734693875
+      },
+      {
+        "epoch": 9,
+        "train_loss": 1.7776294951536218,
+        "test_acc": 0.3195918367346939
+      },
+      {
+        "epoch": 10,
+        "train_loss": 1.7498539632680465,
+        "test_acc": 0.34
+      }
+    ],
+    "accuracy": 0.34,
+    "macro_precision": 0.3196733969172098,
+    "macro_recall": 0.33999999999999997,
+    "macro_f1": 0.2825467814865363,
+    "clinical_safety_score": 0.6469387755102041,
+    "distress_group_recall": 0.6564285714285715
+  },
+  "ablate_no_branch48": {
+    "name": "ablate_no_branch48",
+    "category": "component_ablation",
+    "params": {
+      "lr": 0.001,
+      "batch_size": 16,
+      "warm_start": true,
+      "label_smoothing": 0.1,
+      "branches": [
+        "96",
+        "192"
+      ]
+    },
+    "n_params": 1062007,
+    "train_size": 980,
+    "test_size": 2450,
+    "epochs": 10,
+    "seconds": 2611.9043176174164,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.9570500393303074,
+        "test_acc": 0.14489795918367346
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.9495277579949826,
+        "test_acc": 0.2004081632653061
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.9415187534020872,
+        "test_acc": 0.17387755102040817
+      },
+      {
+        "epoch": 4,
+        "train_loss": 1.9031462936985248,
+        "test_acc": 0.24081632653061225
+      },
+      {
+        "epoch": 5,
+        "train_loss": 1.8334877938640362,
+        "test_acc": 0.3253061224489796
+      },
+      {
+        "epoch": 6,
+        "train_loss": 1.756781294881081,
+        "test_acc": 0.3551020408163265
+      },
+      {
+        "epoch": 7,
+        "train_loss": 1.699673961133373,
+        "test_acc": 0.4163265306122449
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.6790239139479033,
+        "test_acc": 0.46448979591836737
+      },
+      {
+        "epoch": 9,
+        "train_loss": 1.6216522343304693,
+        "test_acc": 0.4179591836734694
+      },
+      {
+        "epoch": 10,
+        "train_loss": 1.5904390471322196,
+        "test_acc": 0.4306122448979592
+      }
+    ],
+    "accuracy": 0.4306122448979592,
+    "macro_precision": 0.40713883034737536,
+    "macro_recall": 0.4306122448979592,
+    "macro_f1": 0.3833674258962437,
+    "clinical_safety_score": 0.6213265306122449,
+    "distress_group_recall": 0.5021428571428571
+  },
+  "ablate_no_branch96": {
+    "name": "ablate_no_branch96",
+    "category": "component_ablation",
+    "params": {
+      "lr": 0.001,
+      "batch_size": 16,
+      "warm_start": true,
+      "label_smoothing": 0.1,
+      "branches": [
+        "48",
+        "192"
+      ]
+    },
+    "n_params": 1057783,
+    "train_size": 980,
+    "test_size": 2450,
+    "epochs": 10,
+    "seconds": 2434.0509650707245,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.9570565213962476,
+        "test_acc": 0.15591836734693879
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.9407040707919063,
+        "test_acc": 0.24816326530612245
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.8950991221836635,
+        "test_acc": 0.18285714285714286
+      },
+      {
+        "epoch": 4,
+        "train_loss": 1.8215044848772943,
+        "test_acc": 0.4036734693877551
+      },
+      {
+        "epoch": 5,
+        "train_loss": 1.708731782679655,
+        "test_acc": 0.446530612244898
+      },
+      {
+        "epoch": 6,
+        "train_loss": 1.7075303403698667,
+        "test_acc": 0.5036734693877551
+      },
+      {
+        "epoch": 7,
+        "train_loss": 1.591208028793335,
+        "test_acc": 0.4738775510204082
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.5731583639067046,
+        "test_acc": 0.5118367346938776
+      },
+      {
+        "epoch": 9,
+        "train_loss": 1.565534336226327,
+        "test_acc": 0.49918367346938775
+      },
+      {
+        "epoch": 10,
+        "train_loss": 1.5103697392405295,
+        "test_acc": 0.5102040816326531
+      }
+    ],
+    "accuracy": 0.5102040816326531,
+    "macro_precision": 0.5017512351757795,
+    "macro_recall": 0.5102040816326531,
+    "macro_f1": 0.45949567197826163,
+    "clinical_safety_score": 0.6378571428571429,
+    "distress_group_recall": 0.465
+  },
+  "ablate_no_branch192": {
+    "name": "ablate_no_branch192",
+    "category": "component_ablation",
+    "params": {
+      "lr": 0.001,
+      "batch_size": 16,
+      "warm_start": true,
+      "label_smoothing": 0.1,
+      "branches": [
+        "48",
+        "96"
+      ]
+    },
+    "n_params": 1048471,
+    "train_size": 980,
+    "test_size": 2450,
+    "epochs": 10,
+    "seconds": 1557.810748577118,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.9574007812811405,
+        "test_acc": 0.15061224489795919
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.9472546231989958,
+        "test_acc": 0.18244897959183673
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.944431887840738,
+        "test_acc": 0.17795918367346938
+      },
+      {
+        "epoch": 4,
+        "train_loss": 1.9376080070223127,
+        "test_acc": 0.19551020408163267
+      },
+      {
+        "epoch": 5,
+        "train_loss": 1.9283274178602257,
+        "test_acc": 0.21306122448979592
+      },
+      {
+        "epoch": 6,
+        "train_loss": 1.8939578163380526,
+        "test_acc": 0.26163265306122446
+      },
+      {
+        "epoch": 7,
+        "train_loss": 1.853681039323612,
+        "test_acc": 0.28775510204081634
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.8362716256355753,
+        "test_acc": 0.3081632653061224
+      },
+      {
+        "epoch": 9,
+        "train_loss": 1.800336724884656,
+        "test_acc": 0.3110204081632653
+      },
+      {
+        "epoch": 10,
+        "train_loss": 1.7962337892882678,
+        "test_acc": 0.2922448979591837
+      }
+    ],
+    "accuracy": 0.2922448979591837,
+    "macro_precision": 0.2676707029154916,
+    "macro_recall": 0.2922448979591836,
+    "macro_f1": 0.22415477488444108,
+    "clinical_safety_score": 0.6685714285714286,
+    "distress_group_recall": 0.775
+  },
+  "ablate_no_residual_se": {
+    "name": "ablate_no_residual_se",
+    "category": "component_ablation",
+    "params": {
+      "lr": 0.001,
+      "batch_size": 16,
+      "warm_start": true,
+      "label_smoothing": 0.1,
+      "tail_mode": "plain"
+    },
+    "n_params": 795815,
+    "train_size": 980,
+    "test_size": 2450,
+    "epochs": 10,
+    "seconds": 2204.019151210785,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.9648306924469616,
+        "test_acc": 0.16612244897959183
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.9410953735818668,
+        "test_acc": 0.22938775510204082
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.8715113445204132,
+        "test_acc": 0.34530612244897957
+      },
+      {
+        "epoch": 4,
+        "train_loss": 1.750591002191816,
+        "test_acc": 0.43142857142857144
+      },
+      {
+        "epoch": 5,
+        "train_loss": 1.653019109064219,
+        "test_acc": 0.47306122448979593
+      },
+      {
+        "epoch": 6,
+        "train_loss": 1.6001821829348195,
+        "test_acc": 0.5228571428571429
+      },
+      {
+        "epoch": 7,
+        "train_loss": 1.5269800317530728,
+        "test_acc": 0.4951020408163265
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.5386239849791234,
+        "test_acc": 0.5342857142857143
+      },
+      {
+        "epoch": 9,
+        "train_loss": 1.4756920517707357,
+        "test_acc": 0.5657142857142857
+      },
+      {
+        "epoch": 10,
+        "train_loss": 1.4470474160447413,
+        "test_acc": 0.556734693877551
+      }
+    ],
+    "accuracy": 0.556734693877551,
+    "macro_precision": 0.5522430342744263,
+    "macro_recall": 0.5567346938775511,
+    "macro_f1": 0.535722421171572,
+    "clinical_safety_score": 0.7233673469387756,
+    "distress_group_recall": 0.6678571428571428
+  },
+  "ablate_no_se": {
+    "name": "ablate_no_se",
+    "category": "component_ablation",
+    "params": {
+      "lr": 0.001,
+      "batch_size": 16,
+      "warm_start": true,
+      "label_smoothing": 0.1,
+      "tail_mode": "residual"
+    },
+    "n_params": 1562567,
+    "train_size": 980,
+    "test_size": 2450,
+    "epochs": 10,
+    "seconds": 3109.3923196792603,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.9781597993811784,
+        "test_acc": 0.15428571428571428
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.9509820500198676,
+        "test_acc": 0.2179591836734694
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.9296423284374937,
+        "test_acc": 0.26693877551020406
+      },
+      {
+        "epoch": 4,
+        "train_loss": 1.8518345759839427,
+        "test_acc": 0.26326530612244897
+      },
+      {
+        "epoch": 5,
+        "train_loss": 1.80255752680253,
+        "test_acc": 0.34816326530612246
+      },
+      {
+        "epoch": 6,
+        "train_loss": 1.7461721541930217,
+        "test_acc": 0.3171428571428571
+      },
+      {
+        "epoch": 7,
+        "train_loss": 1.6942461227884098,
+        "test_acc": 0.32612244897959186
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.658060435372956,
+        "test_acc": 0.41918367346938773
+      },
+      {
+        "epoch": 9,
+        "train_loss": 1.6023976068107448,
+        "test_acc": 0.4412244897959184
+      },
+      {
+        "epoch": 10,
+        "train_loss": 1.5819345527765702,
+        "test_acc": 0.45346938775510204
+      }
+    ],
+    "accuracy": 0.45346938775510204,
+    "macro_precision": 0.45080047119448485,
+    "macro_recall": 0.45346938775510204,
+    "macro_f1": 0.4320573163650335,
+    "clinical_safety_score": 0.695204081632653,
+    "distress_group_recall": 0.6928571428571428
+  },
+  "ablate_no_learned_fusion": {
+    "name": "ablate_no_learned_fusion",
+    "category": "component_ablation",
+    "params": {
+      "lr": 0.001,
+      "batch_size": 16,
+      "warm_start": true,
+      "label_smoothing": 0.1,
+      "fusion_mode": "mean"
+    },
+    "n_params": 1567231,
+    "train_size": 980,
+    "test_size": 2450,
+    "epochs": 10,
+    "seconds": 3174.6321773529053,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.955513367360952,
+        "test_acc": 0.15183673469387754
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.9397327666379967,
+        "test_acc": 0.21387755102040817
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.8961907002390648,
+        "test_acc": 0.30081632653061224
+      },
+      {
+        "epoch": 4,
+        "train_loss": 1.8289632091716843,
+        "test_acc": 0.2755102040816326
+      },
+      {
+        "epoch": 5,
+        "train_loss": 1.7876585235401077,
+        "test_acc": 0.3636734693877551
+      },
+      {
+        "epoch": 6,
+        "train_loss": 1.7285025085721697,
+        "test_acc": 0.3240816326530612
+      },
+      {
+        "epoch": 7,
+        "train_loss": 1.6638007309972023,
+        "test_acc": 0.4008163265306122
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.6375263622828893,
+        "test_acc": 0.3889795918367347
+      },
+      {
+        "epoch": 9,
+        "train_loss": 1.6324456083531282,
+        "test_acc": 0.4126530612244898
+      },
+      {
+        "epoch": 10,
+        "train_loss": 1.5987631432864131,
+        "test_acc": 0.386530612244898
+      }
+    ],
+    "accuracy": 0.386530612244898,
+    "macro_precision": 0.3479735288349723,
+    "macro_recall": 0.38653061224489793,
+    "macro_f1": 0.28964299001253213,
+    "clinical_safety_score": 0.6178571428571429,
+    "distress_group_recall": 0.5685714285714286
+  },
+  "ablate_no_label_smoothing": {
+    "name": "ablate_no_label_smoothing",
+    "category": "component_ablation",
+    "params": {
+      "lr": 0.001,
+      "batch_size": 16,
+      "warm_start": true,
+      "label_smoothing": 0.0
+    },
+    "n_params": 1583615,
+    "train_size": 980,
+    "test_size": 2450,
+    "epochs": 10,
+    "seconds": 3215.8226342201233,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.9597832640823052,
+        "test_acc": 0.1620408163265306
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.9457973358582477,
+        "test_acc": 0.20938775510204083
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.9266832556043352,
+        "test_acc": 0.26081632653061226
+      },
+      {
+        "epoch": 4,
+        "train_loss": 1.8382423556580836,
+        "test_acc": 0.27714285714285714
+      },
+      {
+        "epoch": 5,
+        "train_loss": 1.8134524900086073,
+        "test_acc": 0.23755102040816325
+      },
+      {
+        "epoch": 6,
+        "train_loss": 1.7359661384504668,
+        "test_acc": 0.36081632653061224
+      },
+      {
+        "epoch": 7,
+        "train_loss": 1.6432272127696446,
+        "test_acc": 0.35836734693877553
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.5981660740716117,
+        "test_acc": 0.43918367346938775
+      },
+      {
+        "epoch": 9,
+        "train_loss": 1.5301235213571664,
+        "test_acc": 0.43510204081632653
+      },
+      {
+        "epoch": 10,
+        "train_loss": 1.509525126340438,
+        "test_acc": 0.4289795918367347
+      }
+    ],
+    "accuracy": 0.4289795918367347,
+    "macro_precision": 0.4197314861459191,
+    "macro_recall": 0.42897959183673473,
+    "macro_f1": 0.39173934065659777,
+    "clinical_safety_score": 0.661530612244898,
+    "distress_group_recall": 0.6235714285714286
+  },
+  "hpo_lr_5e-4": {
+    "name": "hpo_lr_5e-4",
+    "category": "hyperparameter_sweep",
+    "params": {
+      "lr": 0.0005,
+      "batch_size": 16,
+      "warm_start": true,
+      "label_smoothing": 0.1
+    },
+    "n_params": 1583615,
+    "train_size": 980,
+    "test_size": 2450,
+    "epochs": 10,
+    "seconds": 3210.850935935974,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.957301546602833,
+        "test_acc": 0.1763265306122449
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.9515199155223613,
+        "test_acc": 0.1657142857142857
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.9459969170239506,
+        "test_acc": 0.19387755102040816
+      },
+      {
+        "epoch": 4,
+        "train_loss": 1.919946864186501,
+        "test_acc": 0.2563265306122449
+      },
+      {
+        "epoch": 5,
+        "train_loss": 1.84025437393967,
+        "test_acc": 0.3163265306122449
+      },
+      {
+        "epoch": 6,
+        "train_loss": 1.8142128336186312,
+        "test_acc": 0.3248979591836735
+      },
+      {
+        "epoch": 7,
+        "train_loss": 1.7590736802743405,
+        "test_acc": 0.42244897959183675
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.6984476400881396,
+        "test_acc": 0.47346938775510206
+      },
+      {
+        "epoch": 9,
+        "train_loss": 1.599861429175552,
+        "test_acc": 0.5220408163265307
+      },
+      {
+        "epoch": 10,
+        "train_loss": 1.5753033638000489,
+        "test_acc": 0.4710204081632653
+      }
+    ],
+    "accuracy": 0.4710204081632653,
+    "macro_precision": 0.5340243340468703,
+    "macro_recall": 0.4710204081632653,
+    "macro_f1": 0.4244448988310621,
+    "clinical_safety_score": 0.7223469387755102,
+    "distress_group_recall": 0.7357142857142858
+  },
+  "hpo_lr_2e-3": {
+    "name": "hpo_lr_2e-3",
+    "category": "hyperparameter_sweep",
+    "params": {
+      "lr": 0.002,
+      "batch_size": 16,
+      "warm_start": true,
+      "label_smoothing": 0.1
+    },
+    "n_params": 1583615,
+    "train_size": 980,
+    "test_size": 2450,
+    "epochs": 10,
+    "seconds": 3210.8987102508545,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.96707942923721,
+        "test_acc": 0.15142857142857144
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.9497478777048538,
+        "test_acc": 0.14122448979591837
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.9484325627891386,
+        "test_acc": 0.14204081632653062
+      },
+      {
+        "epoch": 4,
+        "train_loss": 1.9472632476261684,
+        "test_acc": 0.1653061224489796
+      },
+      {
+        "epoch": 5,
+        "train_loss": 1.9423144642187624,
+        "test_acc": 0.19918367346938776
+      },
+      {
+        "epoch": 6,
+        "train_loss": 1.937172488777005,
+        "test_acc": 0.18448979591836734
+      },
+      {
+        "epoch": 7,
+        "train_loss": 1.9180516330563293,
+        "test_acc": 0.23795918367346938
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.8840121755794603,
+        "test_acc": 0.26
+      },
+      {
+        "epoch": 9,
+        "train_loss": 1.8388052998756876,
+        "test_acc": 0.23510204081632652
+      },
+      {
+        "epoch": 10,
+        "train_loss": 1.8143402050952522,
+        "test_acc": 0.26040816326530614
+      }
+    ],
+    "accuracy": 0.26040816326530614,
+    "macro_precision": 0.25922482556387066,
+    "macro_recall": 0.26040816326530614,
+    "macro_f1": 0.2382702019757478,
+    "clinical_safety_score": 0.6671428571428571,
+    "distress_group_recall": 0.8178571428571428
+  },
+  "hpo_bs_32": {
+    "name": "hpo_bs_32",
+    "category": "hyperparameter_sweep",
+    "params": {
+      "lr": 0.001,
+      "batch_size": 32,
+      "warm_start": true,
+      "label_smoothing": 0.1
+    },
+    "n_params": 1583615,
+    "train_size": 980,
+    "test_size": 2450,
+    "epochs": 10,
+    "seconds": 3124.0511586666107,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.9575371878487724,
+        "test_acc": 0.20244897959183675
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.9465361312944063,
+        "test_acc": 0.1493877551020408
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.9257475346935038,
+        "test_acc": 0.2253061224489796
+      },
+      {
+        "epoch": 4,
+        "train_loss": 1.8863617376405366,
+        "test_acc": 0.2363265306122449
+      },
+      {
+        "epoch": 5,
+        "train_loss": 1.812880158910946,
+        "test_acc": 0.31673469387755104
+      },
+      {
+        "epoch": 6,
+        "train_loss": 1.7305395525328966,
+        "test_acc": 0.4126530612244898
+      },
+      {
+        "epoch": 7,
+        "train_loss": 1.6809299074873632,
+        "test_acc": 0.40408163265306124
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.621651544862864,
+        "test_acc": 0.45346938775510204
+      },
+      {
+        "epoch": 9,
+        "train_loss": 1.5349529130118233,
+        "test_acc": 0.5363265306122449
+      },
+      {
+        "epoch": 10,
+        "train_loss": 1.4796952617411712,
+        "test_acc": 0.5714285714285714
+      }
+    ],
+    "accuracy": 0.5714285714285714,
+    "macro_precision": 0.5645456962367812,
+    "macro_recall": 0.5714285714285714,
+    "macro_f1": 0.5499354930453745,
+    "clinical_safety_score": 0.7381632653061225,
+    "distress_group_recall": 0.6821428571428572
+  },
+  "hpo_dropout_0.5": {
+    "name": "hpo_dropout_0.5",
+    "category": "hyperparameter_sweep",
+    "params": {
+      "lr": 0.001,
+      "batch_size": 16,
+      "warm_start": true,
+      "label_smoothing": 0.1,
+      "dropout": 0.5
+    },
+    "n_params": 1583615,
+    "train_size": 980,
+    "test_size": 2450,
+    "epochs": 10,
+    "seconds": 3181.0745685100555,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.9672220882104368,
+        "test_acc": 0.1579591836734694
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.9508168531923877,
+        "test_acc": 0.22122448979591836
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.9366040842873709,
+        "test_acc": 0.2073469387755102
+      },
+      {
+        "epoch": 4,
+        "train_loss": 1.9107784825928358,
+        "test_acc": 0.2808163265306122
+      },
+      {
+        "epoch": 5,
+        "train_loss": 1.8565017150372876,
+        "test_acc": 0.2706122448979592
+      },
+      {
+        "epoch": 6,
+        "train_loss": 1.789219831447212,
+        "test_acc": 0.3248979591836735
+      },
+      {
+        "epoch": 7,
+        "train_loss": 1.7323456764221192,
+        "test_acc": 0.38326530612244897
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.6738564685899384,
+        "test_acc": 0.39755102040816326
+      },
+      {
+        "epoch": 9,
+        "train_loss": 1.6654303351227118,
+        "test_acc": 0.423265306122449
+      },
+      {
+        "epoch": 10,
+        "train_loss": 1.6103697338882759,
+        "test_acc": 0.4253061224489796
+      }
+    ],
+    "accuracy": 0.4253061224489796,
+    "macro_precision": 0.4198090010293473,
+    "macro_recall": 0.42530612244897964,
+    "macro_f1": 0.38574602382338935,
+    "clinical_safety_score": 0.6364285714285715,
+    "distress_group_recall": 0.5528571428571428
+  },
+  "pose_exclude_FL": {
+    "name": "pose_exclude_FL",
+    "category": "pose_ablation",
+    "params": {
+      "lr": 0.001,
+      "batch_size": 16,
+      "warm_start": true,
+      "label_smoothing": 0.1
+    },
+    "n_params": 1583615,
+    "train_size": 778,
+    "test_size": 1972,
+    "epochs": 10,
+    "seconds": 36920.8075466156,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.9633163320987574,
+        "test_acc": 0.186105476673428
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.9444738574383498,
+        "test_acc": 0.19776876267748478
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.9142667787546976,
+        "test_acc": 0.2535496957403651
+      },
+      {
+        "epoch": 4,
+        "train_loss": 1.866349180437299,
+        "test_acc": 0.25709939148073024
+      },
+      {
+        "epoch": 5,
+        "train_loss": 1.8171014583509195,
+        "test_acc": 0.2768762677484787
+      },
+      {
+        "epoch": 6,
+        "train_loss": 1.7800146874547924,
+        "test_acc": 0.30831643002028397
+      },
+      {
+        "epoch": 7,
+        "train_loss": 1.7819319080877427,
+        "test_acc": 0.3037525354969574
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.7555730971088752,
+        "test_acc": 0.31490872210953347
+      },
+      {
+        "epoch": 9,
+        "train_loss": 1.7387984310753242,
+        "test_acc": 0.32809330628803246
+      },
+      {
+        "epoch": 10,
+        "train_loss": 1.6990397730339462,
+        "test_acc": 0.3620689655172414
+      }
+    ],
+    "accuracy": 0.3620689655172414,
+    "macro_precision": 0.32340348435751415,
+    "macro_recall": 0.3625624299489249,
+    "macro_f1": 0.3059168933011637,
+    "clinical_safety_score": 0.6622718052738337,
+    "distress_group_recall": 0.684772929652716
+  },
+  "pose_exclude_FR": {
+    "name": "pose_exclude_FR",
+    "category": "pose_ablation",
+    "params": {
+      "lr": 0.001,
+      "batch_size": 16,
+      "warm_start": true,
+      "label_smoothing": 0.1
+    },
+    "n_params": 1583615,
+    "train_size": 781,
+    "test_size": 1961,
+    "epochs": 10,
+    "seconds": 2056.6929366588593,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.962711243867569,
+        "test_acc": 0.1774604793472718
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.9496192929076173,
+        "test_acc": 0.17389087200407954
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.941910094396711,
+        "test_acc": 0.1917389087200408
+      },
+      {
+        "epoch": 4,
+        "train_loss": 1.9249820007099538,
+        "test_acc": 0.24834268230494647
+      },
+      {
+        "epoch": 5,
+        "train_loss": 1.870705256083558,
+        "test_acc": 0.29831718510963795
+      },
+      {
+        "epoch": 6,
+        "train_loss": 1.8380820825982185,
+        "test_acc": 0.2865884752677206
+      },
+      {
+        "epoch": 7,
+        "train_loss": 1.7644352175667406,
+        "test_acc": 0.3258541560428353
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.7134671108976063,
+        "test_acc": 0.4176440591534931
+      },
+      {
+        "epoch": 9,
+        "train_loss": 1.654594632635959,
+        "test_acc": 0.44212136664966856
+      },
+      {
+        "epoch": 10,
+        "train_loss": 1.5690379467877476,
+        "test_acc": 0.35339112697603264
+      }
+    ],
+    "accuracy": 0.35339112697603264,
+    "macro_precision": 0.34665393474625855,
+    "macro_recall": 0.35320666130696543,
+    "macro_f1": 0.29231097079926205,
+    "clinical_safety_score": 0.5921723610402856,
+    "distress_group_recall": 0.4765279007971656
+  },
+  "pose_exclude_HL": {
+    "name": "pose_exclude_HL",
+    "category": "pose_ablation",
+    "params": {
+      "lr": 0.001,
+      "batch_size": 16,
+      "warm_start": true,
+      "label_smoothing": 0.1
+    },
+    "n_params": 1583615,
+    "train_size": 782,
+    "test_size": 1964,
+    "epochs": 10,
+    "seconds": 1931.91965341568,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.9671333061764613,
+        "test_acc": 0.1410386965376782
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.954992899809347,
+        "test_acc": 0.14205702647657842
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.9466718560289544,
+        "test_acc": 0.15631364562118127
+      },
+      {
+        "epoch": 4,
+        "train_loss": 1.9360270430059994,
+        "test_acc": 0.19144602851323828
+      },
+      {
+        "epoch": 5,
+        "train_loss": 1.943203783096255,
+        "test_acc": 0.18329938900203666
+      },
+      {
+        "epoch": 6,
+        "train_loss": 1.9377182432452735,
+        "test_acc": 0.18075356415478616
+      },
+      {
+        "epoch": 7,
+        "train_loss": 1.9247128731759309,
+        "test_acc": 0.24083503054989816
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.8914116197229955,
+        "test_acc": 0.23014256619144602
+      },
+      {
+        "epoch": 9,
+        "train_loss": 1.85752108212932,
+        "test_acc": 0.23981670061099797
+      },
+      {
+        "epoch": 10,
+        "train_loss": 1.8122746048071194,
+        "test_acc": 0.2510183299389002
+      }
+    ],
+    "accuracy": 0.2510183299389002,
+    "macro_precision": 0.2941391744196364,
+    "macro_recall": 0.2511989062233801,
+    "macro_f1": 0.1508313317338601,
+    "clinical_safety_score": 0.6653513238289206,
+    "distress_group_recall": 0.8178539224526601
+  },
+  "pose_exclude_HR": {
+    "name": "pose_exclude_HR",
+    "category": "pose_ablation",
+    "params": {
+      "lr": 0.001,
+      "batch_size": 16,
+      "warm_start": true,
+      "label_smoothing": 0.1
+    },
+    "n_params": 1583615,
+    "train_size": 783,
+    "test_size": 1964,
+    "epochs": 10,
+    "seconds": 2242.584553718567,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.9699818151664004,
+        "test_acc": 0.14918533604887985
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.950794420023074,
+        "test_acc": 0.15784114052953158
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.9407732422781174,
+        "test_acc": 0.20315682281059064
+      },
+      {
+        "epoch": 4,
+        "train_loss": 1.9412866249242808,
+        "test_acc": 0.20723014256619143
+      },
+      {
+        "epoch": 5,
+        "train_loss": 1.9336805206605758,
+        "test_acc": 0.18126272912423624
+      },
+      {
+        "epoch": 6,
+        "train_loss": 1.9070746027799097,
+        "test_acc": 0.2576374745417515
+      },
+      {
+        "epoch": 7,
+        "train_loss": 1.8666249924692615,
+        "test_acc": 0.29989816700611
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.8412659996466314,
+        "test_acc": 0.20773930753564154
+      },
+      {
+        "epoch": 9,
+        "train_loss": 1.8212309002419542,
+        "test_acc": 0.2739307535641548
+      },
+      {
+        "epoch": 10,
+        "train_loss": 1.8091835269221552,
+        "test_acc": 0.26934826883910384
+      }
+    ],
+    "accuracy": 0.26934826883910384,
+    "macro_precision": 0.2621308239312311,
+    "macro_recall": 0.2690966842032693,
+    "macro_f1": 0.2215703759763327,
+    "clinical_safety_score": 0.4945264765784114,
+    "distress_group_recall": 0.3157894736842105
+  },
+  "pose_exclude_S": {
+    "name": "pose_exclude_S",
+    "category": "pose_ablation",
+    "params": {
+      "lr": 0.001,
+      "batch_size": 16,
+      "warm_start": true,
+      "label_smoothing": 0.1
+    },
+    "n_params": 1583615,
+    "train_size": 792,
+    "test_size": 1939,
+    "epochs": 10,
+    "seconds": 2283.082920074463,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.9610547417342061,
+        "test_acc": 0.1521402784940691
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.947909815142853,
+        "test_acc": 0.1887570912841671
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.9446763402283793,
+        "test_acc": 0.20113460546673542
+      },
+      {
+        "epoch": 4,
+        "train_loss": 1.9390477074517145,
+        "test_acc": 0.20526044352759154
+      },
+      {
+        "epoch": 5,
+        "train_loss": 1.9264670008360738,
+        "test_acc": 0.1923671995874162
+      },
+      {
+        "epoch": 6,
+        "train_loss": 1.9239914260729394,
+        "test_acc": 0.2372356884992264
+      },
+      {
+        "epoch": 7,
+        "train_loss": 1.900339415579131,
+        "test_acc": 0.22537390407426508
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.8725221169115318,
+        "test_acc": 0.2692109334708613
+      },
+      {
+        "epoch": 9,
+        "train_loss": 1.870587605418581,
+        "test_acc": 0.29345023207839094
+      },
+      {
+        "epoch": 10,
+        "train_loss": 1.8223783187191895,
+        "test_acc": 0.2717895822588963
+      }
+    ],
+    "accuracy": 0.2717895822588963,
+    "macro_precision": 0.26622689009286266,
+    "macro_recall": 0.274580738572665,
+    "macro_f1": 0.1785012930981779,
+    "clinical_safety_score": 0.5296544610624033,
+    "distress_group_recall": 0.36493738819320215
+  },
+  "baseline_resnet_lite": {
+    "name": "baseline_resnet_lite",
+    "category": "baseline_architecture",
+    "params": {
+      "lr": 0.001,
+      "batch_size": 16,
+      "label_smoothing": 0.1,
+      "arch": "resnet_lite"
+    },
+    "n_params": 486023,
+    "train_size": 980,
+    "test_size": 2450,
+    "epochs": 10,
+    "seconds": 865.7687141895294,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 2.0334720475333077,
+        "test_acc": 0.17183673469387756
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.9864571824365733,
+        "test_acc": 0.1910204081632653
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.9688721389186625,
+        "test_acc": 0.19224489795918367
+      },
+      {
+        "epoch": 4,
+        "train_loss": 1.9473223102336028,
+        "test_acc": 0.17020408163265305
+      },
+      {
+        "epoch": 5,
+        "train_loss": 1.9480112309358557,
+        "test_acc": 0.17265306122448978
+      },
+      {
+        "epoch": 6,
+        "train_loss": 1.9422116318527534,
+        "test_acc": 0.16775510204081634
+      },
+      {
+        "epoch": 7,
+        "train_loss": 1.9410486211582105,
+        "test_acc": 0.24775510204081633
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.906297375231373,
+        "test_acc": 0.20244897959183675
+      },
+      {
+        "epoch": 9,
+        "train_loss": 1.827313822142932,
+        "test_acc": 0.2620408163265306
+      },
+      {
+        "epoch": 10,
+        "train_loss": 1.740372820776336,
+        "test_acc": 0.32653061224489793
+      }
+    ],
+    "accuracy": 0.32653061224489793,
+    "macro_precision": 0.29537519765206727,
+    "macro_recall": 0.32653061224489793,
+    "macro_f1": 0.25463539289077414,
+    "clinical_safety_score": 0.4816326530612245,
+    "distress_group_recall": 0.205
+  },
+  "baseline_unet_lite": {
+    "name": "baseline_unet_lite",
+    "category": "baseline_architecture",
+    "params": {
+      "lr": 0.001,
+      "batch_size": 16,
+      "label_smoothing": 0.1,
+      "arch": "unet_lite"
+    },
+    "n_params": 464487,
+    "train_size": 980,
+    "test_size": 2450,
+    "epochs": 10,
+    "seconds": 721.1103892326355,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 1.9835069865596537,
+        "test_acc": 0.1657142857142857
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.9645026897897526,
+        "test_acc": 0.15387755102040818
+      },
+      {
+        "epoch": 3,
+        "train_loss": 1.9712123496191842,
+        "test_acc": 0.17877551020408164
+      },
+      {
+        "epoch": 4,
+        "train_loss": 1.9639101519876596,
+        "test_acc": 0.1636734693877551
+      },
+      {
+        "epoch": 5,
+        "train_loss": 1.9599252720268405,
+        "test_acc": 0.156734693877551
+      },
+      {
+        "epoch": 6,
+        "train_loss": 1.9505031648947269,
+        "test_acc": 0.18775510204081633
+      },
+      {
+        "epoch": 7,
+        "train_loss": 1.9387547454055474,
+        "test_acc": 0.18040816326530612
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.9218919685908726,
+        "test_acc": 0.1873469387755102
+      },
+      {
+        "epoch": 9,
+        "train_loss": 1.9051597264348243,
+        "test_acc": 0.20408163265306123
+      },
+      {
+        "epoch": 10,
+        "train_loss": 1.868371480824996,
+        "test_acc": 0.18693877551020407
+      }
+    ],
+    "accuracy": 0.18693877551020407,
+    "macro_precision": 0.13993245036976037,
+    "macro_recall": 0.18693877551020407,
+    "macro_f1": 0.09016587672251375,
+    "clinical_safety_score": 0.5940816326530612,
+    "distress_group_recall": 0.6285714285714286
+  }
+}
